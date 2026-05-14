@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book an Appointment — Velvet Glow Beauty Salon</title>
+<meta name="description" content="Reserve your luxury beauty appointment at Velvet Glow. Choose your service, stylist and time.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header"><div class="container nav">
+  <a href="index.html" class="logo"><span class="logo-mark">✦</span> Velvet <span class="text-gradient">Glow</span></a>
+  <nav><ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="book.html">Book</a></li>
+    <li><a href="gallery.html">Gallery</a></li><li><a href="offers.html">Offers</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+  </ul></nav>
+  <div class="nav-actions"><a href="book.html" class="btn btn-primary desktop">Book Now</a>
+  <button class="menu-toggle"><span></span><span></span><span></span></button></div>
+</div></header>
+
+<section class="page-hero">
+  <div class="container">
+    <span style="font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--rose-deep)">Reserve</span>
+    <h1>Book Your <em class="text-gradient">Ritual</em></h1>
+    <p>Reserve your moment of beauty — we'll confirm your appointment within hours.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="max-width:780px">
+    <form id="book-form" class="glass" style="padding:40px">
+      <div class="form-grid">
+        <div class="field"><label>Full Name *</label><input type="text" name="name" required><div class="error">Please enter your name</div></div>
+        <div class="field"><label>Phone *</label><input type="tel" name="phone" required><div class="error">Please enter your phone</div></div>
+        <div class="field full"><label>Email *</label><input type="email" name="email" required><div class="error">Please enter a valid email</div></div>
+        <div class="field"><label>Service *</label><select name="service" required>
+          <option value="">Select a service</option>
+          <option>Haircut & Styling</option><option>Hair Coloring</option><option>Bridal Makeup</option>
+          <option>Party Makeup</option><option>Signature Facial</option><option>Manicure & Pedicure</option>
+          <option>Keratin Treatment</option><option>Skin Treatment</option><option>Lash & Brow</option>
+        </select><div class="error">Please choose a service</div></div>
+        <div class="field"><label>Stylist</label><select name="stylist">
+          <option>Any available</option><option>Eleanor Vance</option><option>Camille Rose</option><option>Aurora Bennett</option>
+        </select></div>
+        <div class="field"><label>Date *</label><input type="date" name="date" required><div class="error">Pick a date</div></div>
+        <div class="field"><label>Time *</label><input type="time" name="time" required><div class="error">Pick a time</div></div>
+        <div class="field full"><label>Notes</label><textarea name="notes" placeholder="Anything we should know..."></textarea></div>
+        <div class="full"><button type="submit" class="btn btn-primary" style="width:100%">Request Appointment ✦</button></div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer-grid">
+  <div><div class="logo"><span class="logo-mark">✦</span> Velvet <span class="text-gradient">Glow</span></div>
+  <p style="margin-top:14px;color:var(--muted);font-family:'Cormorant Garamond',serif;font-size:18px;max-width:380px">A sanctuary of beauty where elegance meets self-care.</p>
+  <div class="socials"><a class="social" href="#">◉</a><a class="social" href="#">f</a><a class="social" href="#">P</a></div></div>
+  <div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="book.html">Book</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="offers.html">Offers</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+  <div><h4>Visit Us</h4><ul><li>24 Rosewood Avenue</li><li>Beverly Hills, CA</li><li>+1 (555) 555-0123</li><li>hello@velvetglow.com</li></ul></div>
+</div><div class="footer-bottom">© <span class="year"></span> Velvet Glow Beauty Salon. Crafted with love.</div></div></footer>
+<a href="https://wa.me/15555550123" class="whatsapp">✆</a><div class="toast" id="toast"></div>
+<script src="js/main.js"></script>
+</body></html>
